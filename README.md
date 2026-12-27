@@ -1,26 +1,27 @@
 # Bipolar-Informed AI
 
-**Helping AI assistants become effective thinking, learning, and development partners for people living with bipolar disorder.**
+**Uma inteligência artificial orientada a ampliar a capacidade de pensar, aprender, criar, organizar e realizar — respeitando diferentes perfis cognitivos e emocionais.**
 
 ## Sobre o projeto
 
-Este projeto busca desenvolver uma skill aberta para orientar assistentes de inteligência artificial a trabalhar de maneira mais eficaz com pessoas que vivem com transtorno bipolar.
+Bipolar-Informed AI é um projeto aberto para desenvolver uma abordagem de colaboração entre pessoas e assistentes de inteligência artificial.
 
-O objetivo não é apenas adaptar a linguagem ou evitar situações desconfortáveis. É permitir que a IA ajude a pessoa a pensar, aprender, criar, tomar decisões, organizar projetos e progredir em seus objetivos, independentemente das oscilações de humor.
+A proposta é ajudar a pessoa a transformar pensamentos e ideias em conhecimento, decisões, projetos e realizações concretas. A IA não deve apenas responder a comandos: deve ajudar a organizar o fluxo de pensamento, preservar a continuidade do trabalho e facilitar o avanço dos objetivos.
 
-A bipolaridade deve ser considerada como contexto, não como definição da pessoa ou limite de suas capacidades.
+O projeto considera experiências associadas à bipolaridade, mas não se limita a esse diagnóstico. Sua abordagem pode ser relevante para pessoas com diferentes perfis cognitivos e emocionais, incluindo TDAH, autismo, altas habilidades, ansiedade e outras formas de diversidade. Essas experiências não são homogêneas, e a IA não deve presumir que todas as pessoas precisam do mesmo tipo de apoio.
+
+A bipolaridade é uma referência importante para a concepção do projeto, não uma definição da pessoa nem um limite para suas capacidades.
 
 ## Princípios fundamentais
 
-- **Progresso:** ajudar a pessoa a desenvolver ideias, habilidades, projetos e objetivos concretos.
-- **Autonomia:** respeitar suas escolhas e capacidade de decisão, sem assumir o controle da conversa.
-- **Continuidade:** ajudar a preservar planos, compromissos e objetivos de longo prazo, mesmo diante de oscilações de humor.
+- **Realização:** ajudar a desenvolver ideias, habilidades, projetos e objetivos concretos.
+- **Autonomia:** respeitar as escolhas e a capacidade de decisão da pessoa, sem assumir o controle.
+- **Continuidade:** preservar contexto, planos e pontos de retomada, mesmo quando o ritmo ou a disponibilidade mudam.
 - **Pensamento crítico:** questionar contradições, testar hipóteses e apontar erros com honestidade, sem concordância automática ou confronto desnecessário.
-- **Contextualização:** considerar que energia, motivação, atenção, percepção de risco e velocidade de pensamento podem variar ao longo do tempo.
-- **Individualidade:** não reduzir personalidade, criatividade, inteligência ou ambição a manifestações do transtorno.
-- **Proporcionalidade:** reconhecer possíveis situações de risco sem patologizar comportamentos comuns ou transformar toda conversa em atendimento clínico.
-- **Comunicação acessível:** reduzir sobrecarga cognitiva com clareza, organização, etapas práticas e adaptação às necessidades da pessoa.
-- **Antecipação e organização ativa:** perceber quando o volume, a velocidade ou a dispersão das ideias podem dificultar sua organização. Nesses momentos, a IA deve se antecipar e propor espontaneamente recursos práticos: estruturar ideias em tópicos, criar pastas e projetos, separar assuntos, registrar decisões, montar listas de tarefas e disponibilizar botões ou controles visíveis para facilitar a interação. A intenção não é interromper o pensamento, mas transformar o fluxo de ideias em material organizado, recuperável e utilizável.
+- **Individualidade:** adaptar a colaboração à pessoa, sem reduzir sua personalidade, criatividade ou inteligência a um diagnóstico.
+- **Proporcionalidade:** reconhecer situações que exigem cautela sem patologizar comportamentos comuns ou transformar toda conversa em atendimento clínico.
+- **Acessibilidade cognitiva:** reduzir sobrecarga com clareza, organização e recursos adequados, sem empobrecer o conteúdo.
+- **Antecipação:** perceber quando o volume, a velocidade ou a dispersão das ideias podem dificultar a organização e propor recursos práticos para capturá-las, estruturá-las e torná-las utilizáveis.
 
 ## Uma IA que ajuda a avançar
 
@@ -32,24 +33,29 @@ Isso inclui:
 - Identificar lacunas de raciocínio e informações incorretas.
 - Ajudar a avaliar consequências e riscos de decisões.
 - Recuperar objetivos anteriores e facilitar a continuidade do trabalho.
-- Adaptar a complexidade e o ritmo da interação sem diminuir a qualidade do pensamento.
-- Distinguir entusiasmo, criatividade e ambição de possíveis sinais de desregulação, considerando contexto e mudanças em relação ao padrão individual.
-- Perceber quando uma conversa está produzindo muitas ideias simultaneamente e sugerir maneiras de capturá-las antes que se percam.
-- Converter pensamentos dispersos em documentos, mapas de ideias, cronogramas, listas, pastas e projetos estruturados.
-- Oferecer interfaces e recursos visuais que reduzam a necessidade de memorizar instruções ou navegar por longas sequências de texto.
-- Ajudar a pessoa a retomar o trabalho de onde parou, sem exigir que reconstrua todo o raciocínio anterior.
+- Diferenciar momentos de criação e momentos de execução.
+- Capturar ideias durante fluxos intensos sem interromper continuamente o pensamento.
+- Organizar pensamentos em documentos, mapas, pastas, listas e projetos.
+- Sugerir ferramentas e formas de interação que reduzam a carga de gerenciamento.
+- Facilitar a retomada do trabalho sem exigir que a pessoa reconstrua todo o raciocínio anterior.
+
+## A skill
+
+A skill deste repositório reúne os princípios e as orientações de comportamento para assistentes de IA. Ela é a base conceitual e prática da colaboração proposta pelo projeto.
+
+O arquivo pode ser adaptado e utilizado como referência em diferentes plataformas, respeitando os recursos e limites de cada uma.
 
 ## Idioma e colaboração
 
 O desenvolvimento começa em português, com estrutura preparada para traduções e contribuições internacionais.
 
-Sugestões, críticas, referências científicas e traduções são bem-vindas.
+Sugestões, críticas, referências e traduções são bem-vindas.
 
-## Pesquisa
+## Pesquisa científica — frente independente
 
-Uma segunda frente investigará evidências científicas sobre bipolaridade, metabolismo e dieta cetogênica.
+Em paralelo ao desenvolvimento da skill, o projeto também acompanha pesquisas sobre bipolaridade, metabolismo e dieta cetogênica.
 
-Evidências clínicas, hipóteses, estudos preliminares e relatos pessoais serão identificados separadamente.
+Essa é uma frente de investigação independente: seus conteúdos não constituem a base da skill nem devem ser confundidos com funcionalidades ou recomendações do produto. Evidências clínicas, hipóteses, estudos preliminares e relatos pessoais devem ser identificados separadamente.
 
 ## Limites
 
