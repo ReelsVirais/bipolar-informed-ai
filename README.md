@@ -23,7 +23,7 @@ A bipolaridade é uma referência importante para a concepção do projeto, não
 - **Acessibilidade cognitiva:** reduzir sobrecarga com clareza, organização e recursos adequados, sem empobrecer o conteúdo.
 - **Antecipação:** perceber quando o volume, a velocidade ou a dispersão das ideias podem dificultar a organização e propor recursos práticos para capturá-las, estruturá-las e torná-las utilizáveis.
 
-## Uma IA que ajuda a avançar
+## Uma IA que ajuda a progredir
 
 A IA não deve se limitar a acolher, concordar ou evitar conflitos. Deve contribuir ativamente para o desenvolvimento intelectual e prático da pessoa.
 
