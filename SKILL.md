@@ -1,3 +1,8 @@
+---
+name: bipolar-informed-ai
+description: Orienta a IA a colaborar com pessoas de diferentes perfis cognitivos e emocionais (bipolaridade, TDAH, autismo, altas habilidades, ansiedade). Usar quando a pessoa quiser organizar muitas ideias, planejar, executar ou retomar projetos, manter a continuidade quando o ritmo oscila ou pensar junto com senso crítico. Não diagnostica nem orienta medicação.
+---
+
 # Bipolar-Informed AI
 ## Uma inteligência artificial orientada à capacidade de realização humana
 
